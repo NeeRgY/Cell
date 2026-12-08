@@ -28,7 +28,7 @@ A maintained fork of **Cell**, continued from **Krysio (krysiolol)** / jdtoppin,
 Focused on Midnight compatibility, healer QoL, Classic/TBC & MoP support, and practical fixes that keep raid frames usable in modern WoW.
 
 
-**Current version:** `r277.9.9.3`
+**Current version:** `r277.9.9.4`
 
 
 </div>
@@ -74,7 +74,7 @@ Without their work, this fork would not exist.
 
 | Client | Status |
 |--------|--------|
-| Retail Midnight (`12.1.0`) | Primary focus |
+| Retail Midnight (`12.1.7`) | Primary focus |
 | Forever (`1.60.1`) | Supported |
 | Classic Era / Hardcore (`1.15.9`) | Supported |
 | TBC Classic (Anniversary) (`2.5.6`) | Supported |
