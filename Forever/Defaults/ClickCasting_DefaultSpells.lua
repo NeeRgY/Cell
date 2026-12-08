@@ -485,6 +485,7 @@ local resurrections_for_dead = {
     -- DRUID
     20484, -- 复生
     50769, -- 起死回生
+    437138, 1237948, 1237949, 1237950, 1237951, -- Revive (Forever)
     212040, -- 新生
 
     -- EVOKER
@@ -579,7 +580,7 @@ end
 -------------------------------------------------
 local normalResurrection = {
     ["DRUID"] = {
-        ["nospec:4"] = 50769, -- Revive - 起死回生
+        ["nospec:4"] = {437138, 1237948, 1237949, 1237950, 1237951, 50769}, -- Revive, Forever ids first
         ["spec:4"] = 212040, -- Revitalize - 新生
     },
     ["EVOKER"] = {
@@ -607,7 +608,16 @@ local normalResurrection = {
 do
     for class, t in pairs(normalResurrection) do
         for condition, spell in pairs(t) do
-            t[condition] = F.GetSpellInfo(spell)
+            if type(spell) == "table" then
+                local name
+                for _, id in ipairs(spell) do
+                    name = F.GetSpellInfo(id)
+                    if name then break end
+                end
+                t[condition] = name
+            else
+                t[condition] = F.GetSpellInfo(spell)
+            end
         end
     end
 end

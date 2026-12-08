@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Cell
-## Version: r277.9.9.3-forever
+## Version: r277.9.9.4-forever
 ## Author: enderneko, Krysio, NeRgY
 ## SavedVariables: CellDB, CellDBBackup
 ## LoadSavedVariablesFirst: 1

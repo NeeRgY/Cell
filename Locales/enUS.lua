@@ -163,6 +163,12 @@ select(2, ...).L = setmetatable({
     ["CHANGELOGS"] = [[
 
 
+        <h1>r277.9.9.4 - NeRgY</h1>
+        <h2>Retail</h2>
+        <p>* Fixed a Lua error from the raid marker indicators when the game hides a marker value. The marker is now shown anyway.</p>
+        <p>|cffffd200I have also made my own frame addon called Nucleus. It was inspired by Cell but contains no Cell code. It already has new features that Cell does not have, and you can import your Cell profile there. It is available on CurseForge and Wago and has its own Discord. I am working on it very actively to solve all remaining problems and I am happy to take feedback.|r</p>
+        <br/>
+
         <h1>r277.9.9.3 - NeRgY</h1>
         <h2>Retail</h2>
         <p>* Fixed a Lua error ("attempt to perform boolean test on a secret boolean value") from the Ping Icon indicator that could repeat every time someone pinged while boss or NPC frames were shown.</p>

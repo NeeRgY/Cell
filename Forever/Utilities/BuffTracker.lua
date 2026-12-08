@@ -33,8 +33,9 @@ local unaffected = {}
 -- Extra aura spellIDs used by Blizzard for some class buffs in specific contexts.
 -- Applied generically during spell-name bootstrap so all class buffs can opt-in.
 local buffSpellIdAliases = {
-    stamina = {79104, 79105}, -- Power Word: Fortitude (contextual aura IDs)
+    stamina = {79104, 79105, 21562, 21564}, -- Power Word: Fortitude variants, Prayer of Fortitude
     versatility = {20217}, -- Mark of the Wild legacy aura variant
+    stats = {21849, 21850, 26991}, -- Gift of the Wild
     mastery = {52109}, -- Skyfury legacy/variant entry
     intellect = {23028, 61316}, -- Arcane Brilliance / Dalaran Brilliance variants
     attackPower = {52437, 440364}, -- Battle Shout legacy/timeless scroll variants

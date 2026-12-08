@@ -213,7 +213,9 @@ local function UpdateDrinkingStatus(b)
 
     local found = false
     for i = 1, 40 do
-        local aura = GetAuraDataByIndex(unit, i, "HELPFUL")
+        -- throws in battlegrounds, auras are secret there even out of combat
+        local ok, aura = pcall(GetAuraDataByIndex, unit, i, "HELPFUL")
+        if not ok then return end
         if not aura then break end
         if F.IsValueNonSecret(aura.spellId) and I.IsDrinking(aura.name, aura.spellId) then
             found = true

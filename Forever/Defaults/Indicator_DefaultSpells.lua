@@ -1190,6 +1190,8 @@ local spells =  {
     439530, -- 共生绽华 - Symbiotic Blooms
     474754, -- 共生关系 - Symbiotic Relationship
     29166, -- 激活 - Innervate
+    408120, 1238214, 1238215, -- Wild Growth (Forever, ranks 1 to 3)
+    408124, -- Lifebloom (Forever)
     -- 429224, -- 次级塞纳里奥结界 - Minor Cenarion Ward (removed in 12.0, Durability of Nature redesigned)
 
     -- evoker
@@ -1248,6 +1250,8 @@ local spells =  {
     1241717, -- 炽天使屏障 - Seraphic Barrier
     432496, -- 圣洁壁垒 - Holy Bulwark (Holy Armaments shield variant)
     432502, -- 圣洁武器 - Holy Armaments (Sacred Weapon variant)
+    1310909, 1311593, 1311597, -- Light's Vigil (Forever, ranks 1 to 3)
+    412019, -- Sacred Shield (Forever)
 
     -- priest
     139, -- 恢复 - Renew (removed in 12.0)
@@ -1279,6 +1283,8 @@ local spells =  {
     1253593, -- 虚空之盾 - Void Shield
     1300009, -- 虚空之盾（展开幻象） - Void Shield (Unfolding Vision)
     453846, -- Resonant Energy
+    401877, 1240848, 1240849, -- Prayer of Mending (Forever, ranks 1 to 3)
+    431624, -- Divine Aegis (Forever)
 
     -- shaman
     974, -- 大地之盾 - Earth Shield (Rank 1)
@@ -1290,6 +1296,8 @@ local spells =  {
     375986, -- 始源之潮 - Primordial Wave
     207400, -- 先祖活力 - Ancestral Vigor
     444490, -- 源水气泡 - Hydrobubble
+    408521, 1239242, 1239243, -- Riptide (Forever, ranks 1 to 3)
+    408514, -- Earth Shield (Forever)
     -- 73920, -- 治疗之雨 - Healing Rain
     -- 456366, -- 治疗之雨 - Healing Rain
 }

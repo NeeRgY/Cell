@@ -3238,6 +3238,18 @@ UnitButton_UpdateLeader = function(self, event)
     end
 end
 
+-- the marker index can be secret, only SetRaidTargetIconTexture can draw it then
+local function ShowRaidIcon(icon, index)
+    if not F.IsValueNonSecret(index) then
+        icon:SetShown(pcall(SetRaidTargetIconTexture, icon.tex, index))
+    elseif type(index) == "number" and index >= 1 and index <= 8 then
+        SetRaidTargetIconTexture(icon.tex, index)
+        icon:Show()
+    else
+        icon:Hide()
+    end
+end
+
 local function UnitButton_UpdatePlayerRaidIcon(self)
     local unit = BD(self).states.displayedUnit
     if not unit then return end
@@ -3247,12 +3259,7 @@ local function UnitButton_UpdatePlayerRaidIcon(self)
     local index = GetRaidTargetIndex(unit)
 
     if enabledIndicators["playerRaidIcon"] then
-        if index then
-            SetRaidTargetIconTexture(playerRaidIcon.tex, index)
-            playerRaidIcon:Show()
-        else
-            playerRaidIcon:Hide()
-        end
+        ShowRaidIcon(playerRaidIcon, index)
     else
         playerRaidIcon:Hide()
     end
@@ -3267,12 +3274,7 @@ local function UnitButton_UpdateTargetRaidIcon(self)
     local index = GetRaidTargetIndex(unit.."target")
 
     if enabledIndicators["targetRaidIcon"] then
-        if index then
-            SetRaidTargetIconTexture(targetRaidIcon.tex, index)
-            targetRaidIcon:Show()
-        else
-            targetRaidIcon:Hide()
-        end
+        ShowRaidIcon(targetRaidIcon, index)
     else
         targetRaidIcon:Hide()
     end
